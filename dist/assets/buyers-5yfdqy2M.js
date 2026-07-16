@@ -1,0 +1,1 @@
+import{r as t}from"./request-BawKU-Kf.js";function n(e){return t.get("/buyers",{params:e})}function s(e){return t.get(`/buyers/${e}`)}function a(e){return t.post("/buyers",e)}function o(e,r){return t.put(`/buyers/${e}`,r)}function y(e){return t.delete(`/buyers/${e}`)}function c(e){return t.patch(`/buyers/${e}/toggle-active`)}export{s as a,a as c,y as d,n as g,c as t,o as u};

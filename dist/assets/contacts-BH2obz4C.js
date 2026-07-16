@@ -1,0 +1,1 @@
+import{r as n}from"./request-BawKU-Kf.js";function a(t){return n.get("/contacts",{params:t})}function c(t){return n.get(`/contacts/${t}`)}function o(t){return n.patch(`/contacts/${t}/read`)}function r(t){return n.delete(`/contacts/${t}`)}export{c as a,r as d,a as g,o as m};
